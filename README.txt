@@ -2,9 +2,9 @@
 Contributors: condless
 Tags: Quantity Processing, Stock, quantity
 Requires at least: 5.2
-Tested up to: 6.7
+Tested up to: 6.8
 Requires PHP: 7.0
-Stable tag: 1.1.7
+Stable tag: 1.1.8
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -42,6 +42,9 @@ WooCommerce 3.4 or greater
 1. Quantity Processing feature
 
 == Changelog ==
+
+= 1.1.8 - May 8, 2025 =
+* Enhancement - WordPress version compatibility
 
 = 1.1.7 - November 12, 2024 =
 * Enhancement - WordPress version compatibility
