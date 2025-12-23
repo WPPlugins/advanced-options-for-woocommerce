@@ -4,7 +4,7 @@
  * Plugin Name: Advanced Options for WooCommerce
  * Plugin URI: https://en.condless.com/advanced-options-for-woocommerce/
  * Description: WooCommerce plugin for more options and customization. Simple and Easy to use.
- * Version: 1.1.8
+ * Version: 1.1.9
  * Author: Condless
  * Author URI: https://en.condless.com/
  * Developer: Condless
@@ -15,10 +15,10 @@
  * License: GPLv2 or later
  * License URI: http://www.gnu.org/licenses/gpl-2.0.html
  * Requires at least: 5.2
- * Tested up to: 6.8
+ * Tested up to: 6.9
  * Requires PHP: 7.0
  * WC requires at least: 3.4
- * WC tested up to: 9.8
+ * WC tested up to: 10.4
  */
 
 /**
