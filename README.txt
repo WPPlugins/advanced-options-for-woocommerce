@@ -2,9 +2,9 @@
 Contributors: condless
 Tags: Quantity Processing, Stock, quantity
 Requires at least: 5.2
-Tested up to: 6.9
+Tested up to: 7.1
 Requires PHP: 7.0
-Stable tag: 1.1.9
+Stable tag: 1.2.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -43,6 +43,12 @@ WooCommerce 3.4 or greater
 
 == Changelog ==
 
+= 1.2.1 - August 13, 2026 =
+* Enhancement - WordPress version compatibility
+
+= 1.2.0 - June 23, 2026 =
+* Enhancement - WordPress version compatibility
+
 = 1.1.9 - December 23, 2025 =
 * Enhancement - WordPress version compatibility
 
@@ -70,7 +76,7 @@ WooCommerce 3.4 or greater
 = 1.1.1 - December 22, 2022 =
 * Enhancement - WooCommerce version compatibility
 
-= 1.1 - August 19, 2022 =
+= 1.1.0 - August 19, 2022 =
 * Enhancement - WooCommerce version compatibility
 
 = 1.0.9 - June 1, 2022 =
@@ -102,5 +108,5 @@ WooCommerce 3.4 or greater
 = 1.0.1 - April 20, 2020 =
 * Feature - Shortcode
 
-= 1.0 - April 15, 2020 =
+= 1.0.0 - April 15, 2020 =
 * Initial release
